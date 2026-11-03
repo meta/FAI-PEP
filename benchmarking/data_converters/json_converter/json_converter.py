@@ -21,6 +21,13 @@ from utils.custom_logger import getLogger
 
 
 class JsonConverter(DataConverterBase):
+    """Parse benchmark output rows as JSON and group metrics by type.
+
+    Collect extracts embedded JSON objects from raw output lines and
+    tracks valid run indexes, while convert groups parsed entries into
+    per-metric detail tables with backward compatible legacy support.
+    """
+
     def __init__(self):
         super().__init__()
 
