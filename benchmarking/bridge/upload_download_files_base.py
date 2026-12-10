@@ -1,5 +1,3 @@
-# pyre-unsafe
-
 file_handles = {}
 
 

@@ -1,5 +1,3 @@
-# pyre-unsafe
-
 result_url_handles = {}
 
 

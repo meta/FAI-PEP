@@ -1,6 +1,5 @@
 #!/usr/bin/env python
 
-# pyre-strict
 
 ##############################################################################
 # Copyright 2017-present, Facebook, Inc.

@@ -1,6 +1,5 @@
 #!/usr/bin/env python
 
-# pyre-unsafe
 
 ##############################################################################
 # Copyright 2021-present, Facebook, Inc.

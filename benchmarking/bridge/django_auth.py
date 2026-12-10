@@ -1,5 +1,3 @@
-# pyre-unsafe
-
 from bridge.auth_base import AuthBase, registerAuth
 
 

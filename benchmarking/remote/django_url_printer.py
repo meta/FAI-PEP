@@ -1,5 +1,3 @@
-# pyre-unsafe
-
 import json
 import os
 import urllib

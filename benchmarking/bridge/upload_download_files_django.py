@@ -1,5 +1,3 @@
-# pyre-unsafe
-
 import os
 
 from bridge.upload_download_files_base import (

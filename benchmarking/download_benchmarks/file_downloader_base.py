@@ -1,5 +1,3 @@
-# pyre-unsafe
-
 download_handles = {}
 
 

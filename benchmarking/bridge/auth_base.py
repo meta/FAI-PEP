@@ -1,5 +1,3 @@
-# pyre-unsafe
-
 auth_handles = {}
 
 
