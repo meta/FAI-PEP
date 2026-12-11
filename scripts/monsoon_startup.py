@@ -1,4 +1,3 @@
-# pyre-strict
 import argparse
 
 import Monsoon.HVPM as HVPM

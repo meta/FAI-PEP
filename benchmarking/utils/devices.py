@@ -1,5 +1,3 @@
-# pyre-unsafe
-
 devices = {
     "ONEPLUS-A3000-8.0.0-26": {
         "name": "ONEPLUS-A3000-8.0.0-26",

@@ -1,5 +1,3 @@
-# pyre-unsafe
-
 import time
 
 from utils.custom_logger import getLogger
