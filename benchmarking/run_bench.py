@@ -14,6 +14,7 @@ import argparse
 import copy
 import json
 import os
+import sys
 
 from lab_driver import LabDriver
 from utils.custom_logger import getLogger, setLoggerLevel
@@ -65,15 +66,23 @@ class RunBench:
                 )
         app = self.repoCls(raw_args=raw_args)
         ret = app.run()
-        if "--query_num_devices" in self.unknowns:
-            return ret
-        if "--fetch_status" in self.unknowns or "--fetch_result" in self.unknowns:
-            return ret
-        if "--list_devices" in self.unknowns:
+        if self._isQueryMode():
             return ret
         if ret is not None:
             setRunStatus(ret >> 8)
         return getRunStatus()
+
+    def _isQueryMode(self):
+        # These modes return their query result instead of a run status.
+        return any(
+            flag in self.unknowns
+            for flag in (
+                "--query_num_devices",
+                "--fetch_status",
+                "--fetch_result",
+                "--list_devices",
+            )
+        )
 
     def _getUnknownArgs(self):
         unknowns = self.unknowns
@@ -271,4 +280,6 @@ class RunBench:
 if __name__ == "__main__":
     raw_args = None
     app = RunBench(raw_args=raw_args)
-    app.run()
+    status = app.run()
+    if not app._isQueryMode():
+        sys.exit(status)
